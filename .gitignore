@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/exports/
+data/media/
+data/*.log
+data/audio.txt
+.DS_Store
+dist/
+build/
